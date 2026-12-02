@@ -24,7 +24,7 @@
     "postinstall": "ts-patch install"
   },
   "overrides": {
-    "glob-parent": "^6.0.1",
+    "glob-parent": "^7.0.0",
     "hosted-git-info": "^10.0.0",
     "url-parse": "^1.5.3",
     "moment": "2.31.0"
