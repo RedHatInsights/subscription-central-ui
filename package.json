@@ -125,7 +125,7 @@
     "prettier": "^3.6.2",
     "pretty-quick": "^4.2.2",
     "source-map-explorer": "^2.5.3",
-    "stylelint": "^17.0.0",
+    "stylelint": "^18.0.0",
     "stylelint-config-recommended-scss": "^17.0.0",
     "stylelint-scss": "^7.3.0",
     "ts-patch": "^4.0.0",
