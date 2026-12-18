@@ -70,7 +70,7 @@
     "testEnvironment": "jsdom",
     "testRunner": "jest-jasmine2",
     "transformIgnorePatterns": [
-      "/node_modules/(?!(@patternfly|uuid|react-intl|@formatjs|intl-messageformat))"
+      "/node_modules/(?!(@patternfly|uuid|react-intl|@formatjs|intl-messageformat|@faker-js))"
     ]
   },
   "dependencies": {
