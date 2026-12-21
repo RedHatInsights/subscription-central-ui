@@ -70,7 +70,7 @@
     "testEnvironment": "jsdom",
     "testRunner": "jest-jasmine2",
     "transformIgnorePatterns": [
-      "/node_modules/(?!(@patternfly|uuid|react-intl|@formatjs|intl-messageformat))"
+      "/node_modules/(?!(@patternfly|uuid|react-intl|@formatjs|intl-messageformat|@faker-js))"
     ]
   },
   "dependencies": {
@@ -96,7 +96,7 @@
     "@babel/preset-flow": "7.29.17",
     "@babel/preset-react": "7.29.17",
     "@babel/preset-typescript": "^7.26.0",
-    "@faker-js/faker": "^9.8.0",
+    "@faker-js/faker": "^10.0.0",
     "@redhat-cloud-services/eslint-config-redhat-cloud-services": "^3.0.0",
     "@redhat-cloud-services/frontend-components-config": "^6.8.3",
     "@redhat-cloud-services/tsc-transform-imports": "^1.2.1",
